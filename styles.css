@@ -479,3 +479,6 @@ html[lang="es"] .lang-es{display:inline;}
 #fd-form-6b145290a53767136e1782a5 .fd-form-subtitle,
 #fd-form-6b145290a53767136e1782a5 label,
 #fd-form-6b145290a53767136e1782a5 p{color:var(--bone)!important;}
+#fd-form-6b145290a53767136e1782a5 input[type="text"],
+#fd-form-6b145290a53767136e1782a5 input[type="email"]{border:1px solid var(--line)!important;background:var(--paper)!important;padding:.9rem 1rem!important;font-family:var(--ui)!important;font-weight:300!important;font-size:.92rem!important;color:var(--cacao)!important;border-radius:0!important;box-shadow:none!important;}
+#fd-form-6b145290a53767136e1782a5 input:focus{outline:none!important;border-color:var(--turquoise)!important;}
