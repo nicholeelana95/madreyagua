@@ -101,8 +101,8 @@ html[lang="es"] .langtoggle .lg-es{opacity:1;}
 .hw{position:absolute;z-index:2;pointer-events:none;font-family:var(--serif);text-transform:lowercase;color:var(--olive);line-height:1.25;text-shadow:0 0 9px rgba(255,255,255,.92),0 0 3px rgba(255,255,255,.95);}
 .hero-subtitle{font-family:var(--serif);font-size:clamp(1rem,4.4vw,1.4rem);letter-spacing:.14em;color:var(--sangre);font-weight:500;text-transform:uppercase;text-align:center;}
 .hw-water{top:8%;right:-2.5%;text-align:right;max-width:44%;font-size:clamp(.6rem,2.6vw,.78rem);letter-spacing:.2em;transform:translateY(2px);}
-.hw-rooted{bottom:16%;left:-2.5%;text-align:left;max-width:45%;font-size:clamp(.6rem,2.6vw,.78rem);letter-spacing:.2em;transform:translateY(4px);}
-.hw-guided{bottom:11%;right:-2.5%;text-align:right;max-width:46%;font-size:clamp(.6rem,2.6vw,.78rem);letter-spacing:.2em;transform:translateY(4px);}
+.hw-rooted{bottom:16%;left:-2.5%;text-align:left;max-width:45%;font-size:clamp(.6rem,2.6vw,.78rem);letter-spacing:.2em;transform:translateY(8px);}
+.hw-guided{bottom:11%;right:-2.5%;text-align:right;max-width:46%;font-size:clamp(.6rem,2.6vw,.78rem);letter-spacing:.2em;transform:translateY(8px);}
 .hero-sun{width:30px;height:30px;stroke:var(--sienna);stroke-width:1.4;fill:none;margin-bottom:1.4rem;}
 .hero-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.9rem,14.5vw,5.6rem);line-height:.9;letter-spacing:-.01em;color:var(--sangre);text-transform:none;}
 .hero-sub{font-family:var(--ui);font-weight:500;font-size:.72rem;letter-spacing:.36em;text-transform:uppercase;color:var(--tobacco);margin:1.4rem 0 1.9rem;}
@@ -335,7 +335,8 @@ html[lang="es"] .lang-es{display:inline;}
 
 /* ---- Homepage bridge: tan torn-paper journal note ---- */
 .bridge{background-color:var(--paper);padding:clamp(3.2rem,10vw,6.4rem) 1.4rem;}
-.bridge .wrap-narrow{
+.bridge .wrap-narrow,
+.note-card{
   position:relative;max-width:580px;margin:0 auto;
   padding:clamp(2.8rem,7vw,4rem) clamp(2rem,6.5vw,3.6rem);
   color:var(--cacao);
@@ -351,7 +352,7 @@ html[lang="es"] .lang-es{display:inline;}
   -webkit-mask-size:100% 100%; mask-size:100% 100%;
   -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat;
 }
-.bridge .wrap-narrow > *{position:relative;}
+.bridge .wrap-narrow > *,.note-card > *{position:relative;}
 .bridge .lede{color:var(--cacao);}
 
 /* ---- About page portraits ---- */
