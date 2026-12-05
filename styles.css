@@ -468,3 +468,14 @@ html[lang="es"] .lang-es{display:inline;}
 #fd-form-6a4b44f15a5bca9d6217e2c7 .fd-form-inline,
 #fd-form-6a4b44f15a5bca9d6217e2c7 .fd-card,
 #fd-form-6a4b44f15a5bca9d6217e2c7 form{background:transparent!important;background-color:transparent!important;box-shadow:none!important;border:none!important;}
+
+/* ---- Bridge waitlist (Flodesk): blend into the green CTA band ---- */
+#fd-form-6b145290a53767136e1782a5{background:transparent!important;box-shadow:none!important;max-width:440px;margin:1.9rem auto 0;}
+#fd-form-6b145290a53767136e1782a5 .fd-form-content,
+#fd-form-6b145290a53767136e1782a5 .fd-form-inline,
+#fd-form-6b145290a53767136e1782a5 .fd-card,
+#fd-form-6b145290a53767136e1782a5 form{background:transparent!important;background-color:transparent!important;box-shadow:none!important;border:none!important;}
+#fd-form-6b145290a53767136e1782a5 .fd-form-title,
+#fd-form-6b145290a53767136e1782a5 .fd-form-subtitle,
+#fd-form-6b145290a53767136e1782a5 label,
+#fd-form-6b145290a53767136e1782a5 p{color:var(--bone)!important;}
