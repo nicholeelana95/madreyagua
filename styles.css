@@ -309,8 +309,8 @@ html[lang="es"] .lang-es{display:inline;}
 .ocards{display:grid;grid-template-columns:1fr;gap:1.1rem;max-width:1000px;margin:0 auto;}
 .ocard{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);text-decoration:none;overflow:hidden;transition:transform .25s,box-shadow .3s,border-color .3s;}
 .ocard:hover{transform:translateY(-3px);border-color:var(--sienna);box-shadow:0 14px 34px rgba(58,36,23,.10);}
-.ocard-img{display:block;height:210px;background-color:var(--card,#3A2417);background-size:cover;background-position:center;}
-.ocard--sessions .ocard-img{background-color:var(--forest);background-image:url('images/sessions.jpg');}
+.ocard-img{display:block;aspect-ratio:1/1;background-color:var(--card,#3A2417);background-size:cover;background-position:center;}
+.ocard--sessions .ocard-img{background-color:var(--forest);background-image:url('images/sessions.webp');}
 .ocard--mentorship .ocard-img{background-color:var(--maize);background-image:url('images/mentorship.jpg');}
 .ocard--gatherings .ocard-img{background-color:var(--sienna);background-image:url('images/gatherings.jpg');}
 .ocard-body{display:flex;flex-direction:column;flex:1;padding:1.9rem 1.6rem 1.7rem;text-align:center;}
@@ -328,7 +328,6 @@ html[lang="es"] .lang-es{display:inline;}
 
 @media (min-width:768px){
   .ocards{grid-template-columns:repeat(3,1fr);gap:1.2rem;}
-  .ocard-img{height:240px;}
   .gallery{grid-template-columns:repeat(3,1fr);}
 }
 
@@ -363,7 +362,7 @@ html[lang="es"] .lang-es{display:inline;}
 
 
 /* ======== Offerings: The Bridge doorway + detail components ======== */
-.ocard--bridge .ocard-img{background-color:var(--sangre);background-image:radial-gradient(circle at 68% 30%,rgba(241,232,213,.22),rgba(241,232,213,0) 46%);}
+.ocard--bridge .ocard-img{background-color:var(--sangre);background-image:url('images/bridge.webp');}
 .sec-h{font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,4.5vw,2rem);color:var(--cacao);text-align:center;line-height:1.1;margin:0 auto 1.4rem;}
 /* This is for you if */
 .foryou{max-width:620px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--sienna);border-radius:0 8px 8px 0;padding:1.5rem 1.7rem;box-shadow:0 10px 30px -20px rgba(58,36,23,.28);}
@@ -414,7 +413,7 @@ html[lang="es"] .lang-es{display:inline;}
 .tier--deep .tier-book:hover{border-color:var(--sangre);}
 
 /* --- culinary doorway card --- */
-.ocard--culinary .ocard-img{background-color:var(--clay);background-image:radial-gradient(circle at 32% 34%,rgba(241,232,213,.24),rgba(241,232,213,0) 50%);}
+.ocard--culinary .ocard-img{background-color:var(--clay);background-image:url('images/nourishment.webp');}
 /* --- inquiry form select --- */
 .field select{width:100%;border:1px solid var(--line);background:var(--paper);padding:.9rem 1rem;font-family:var(--ui);font-weight:300;font-size:.92rem;color:var(--cacao);border-radius:0;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239E4A28' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;}
 .field select:focus{outline:none;border-color:var(--turquoise);}
